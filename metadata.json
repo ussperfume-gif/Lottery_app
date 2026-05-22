@@ -1,0 +1,6 @@
+{
+  "name": "わくわく！くじ引きポータル",
+  "description": "誰でも簡単に楽しめる、アニメーション豊かな抽選・くじ引きアプリです。項目を入力して運試しをしましょう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
